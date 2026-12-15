@@ -153,13 +153,13 @@ heart-disease-prediction/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Harshawasthi01/heart-disease-prediction.git
+git clone https://github.com/Utkarsh397/Heart_Disease_prediction.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd heart-disease-prediction
+cd Heart_Disease_prediction
 ```
 
 3. Install dependencies:
@@ -188,8 +188,8 @@ This project is developed for educational and machine learning research purposes
 
 ## Author
 
-**Harsh Awasthi**
+**Utkarsh Tiwari**
 
-B.Tech – Computer Science and Data Science
+B.Tech – Computer Science and Engineering 
 
-GitHub: [Harshawasthi01](https://github.com/Harshawasthi01)
+GitHub: [Utkarsh397](https://github.com/Utkarsh397)
